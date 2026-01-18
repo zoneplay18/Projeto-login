@@ -6,6 +6,7 @@
     }
     section#login {
         width: 90vw;
+        height: 290px;
 
     }
     section#login > div#imagem {
@@ -26,6 +27,7 @@
     }
     section#login {
         width: 900px;
+        height:300px;
 
     }
     section#login > div#imagem {
@@ -36,5 +38,8 @@
     section#login > div#formulario {
         float: left;
         width: 50%;
+    }
+    div#formulario > p {
+        margin: 10px 0px;
     }
 }
