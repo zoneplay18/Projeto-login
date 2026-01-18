@@ -6,6 +6,7 @@
     <title>Login</title>
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="estilos/media-querry.css">
 </head>
 <body>
     <main>
@@ -13,16 +14,24 @@
             <div id="imagem">
                 
             </div>
-            <div id="formulári">
+            <div id="formulario">
                 <h1>login</h1>
                 <p>Seja bem-vindo(a) novamente. Faça login para acessar sua conta e poder fazer as comfigurações no seu ambiente.</p>
                 <form action="login.php" method="post">
-                    <label for="iemail">
-                        <input type="email" name="email" id="iemail">
-                    </label><br>
-                    <label for="isenha">
-                        <input type="password" name="senha" id="isenha">
-                    </label>
+                    <div class="campo">
+                        <i class="fa-solid fa-user"></i>
+                        <label for="ilogin"></label>
+                            <input type="email" name="login" id="ilogin" placeholder="seu email aqui" required>
+                        
+                    </div>
+                    <div class="campo">
+                        <i class="fa-solid fa-key"></i>
+                        <label for="isenha"></label>
+                            <input type="password" name="senha" id="isenha" placeholder="sua senha aqui" maxlength="30" minlength="8">
+                        
+                    </div>
+                    <input type="submit" value="Entrar">
+                    <a href="esqueci.php" class="botao">Esqueci minha senha<i class="fa-solid fa-envelope"></i></a>
                 </form>
             </div>
         </section>
